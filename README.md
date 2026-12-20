@@ -1,4 +1,4 @@
-# Demoappaz204 - Modern E-Commerce Web Application
+# Modern E-Commerce Web Application
 
 [![.NET](https://img.shields.io/badge/.NET-8.0-512BD4)](https://dotnet.microsoft.com/)
 [![Azure](https://img.shields.io/badge/Azure-Deployed-0078D4)](https://azure.microsoft.com/)
