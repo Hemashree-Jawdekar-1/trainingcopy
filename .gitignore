@@ -361,3 +361,62 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+.history/
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+*.local
+*.secrets.json
+secrets/
+
+# ASP.NET Core and .NET
+*.deps.json
+*.runtimeconfig.json
+TestResults/
+coverage/
+coverage.*
+
+# Application publish and archive output
+publish/
+PublishProfiles/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Azure and deployment tooling
+.azure/*
+!.azure/config
+.azurite/
+.local/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.pnpm-store/
+dist/
+build/
+
+# JetBrains IDEs
+.idea/
+*.sln.iml
