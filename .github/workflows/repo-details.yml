@@ -1,0 +1,22 @@
+name: First workflow           # a clear display name
+
+on: push                      # which event starts it?
+
+jobs:
+  testflow:                   # a job id
+    runs-on: ubuntu-latest    # the runner label
+    steps:
+      - name: Print repository details
+        env:
+          BRANCH: ${{ github.ref_name }}
+          COMMIT: ${{ github.sha }}
+          PUSHED_BY: ${{ github.actor }}
+          EVENT: ${{ github.event_name }}
+          RUNNER_OS: ${{ runner.os }}
+        run: |
+          echo "Repository : ${{ github.repository }}"
+          echo "Branch     : $BRANCH"
+          echo "Commit     : $COMMIT"
+          echo "Pushed by  : $PUSHED_BY"
+          echo "Event      : $EVENT"
+          echo "Runner OS  : $RUNNER_OS"
