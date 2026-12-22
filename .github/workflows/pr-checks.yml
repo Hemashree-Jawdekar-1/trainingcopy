@@ -1,7 +1,7 @@
 name: PR checks
 on:
      pull_request:
-       branches: [ training01 ]        # the base branch of your repository
+       branches: [ main ]        # the base branch of your repository
        paths:
          - 'Demoappaz204/**'              # the folder with the application code
          - '.github/workflows/pr-checks.yml'
